@@ -1,0 +1,11 @@
+Your Name
+Full-Stack Engineer, AI Builder, and Product Designer
+
+Replace this placeholder with your real resume by uploading a PDF to the Supabase
+resume bucket from the admin dashboard, then update the resume asset URL.
+
+Highlights
+- AI-native product engineering
+- Premium frontend systems
+- Design systems and dashboards
+- Supabase, OpenAI, Next.js, React, TypeScript, Three.js

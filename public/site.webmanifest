@@ -1,0 +1,17 @@
+{
+  "name": "Elite Portfolio",
+  "short_name": "Portfolio",
+  "description": "A premium dynamic portfolio web application.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#060812",
+  "theme_color": "#060812",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}
+
