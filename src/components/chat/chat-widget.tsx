@@ -133,7 +133,7 @@ export function ChatWidget({ data }: { data: PortfolioData }) {
   return (
     <>
       <Button
-        className="fixed bottom-5 right-5 z-50 rounded-full shadow-2xl"
+        className="fixed bottom-5 right-5 z-50 rounded-full shadow-2xl max-sm:size-12 max-sm:p-0"
         size="lg"
         variant="magnetic"
         onClick={() => {
@@ -143,7 +143,7 @@ export function ChatWidget({ data }: { data: PortfolioData }) {
         }}
       >
         <MessageSquare className="size-4" />
-        Ask AI
+        <span className="max-sm:sr-only">Ask AI</span>
       </Button>
 
       <AnimatePresence>

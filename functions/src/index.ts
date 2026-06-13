@@ -56,7 +56,8 @@ function cors(req: HttpRequest, res: HttpResponse) {
     .split(",")
     .map((origin) => origin.trim())
     .filter(Boolean);
-  const origin = req.headers.origin || "";
+  const rawOrigin = req.headers.origin;
+  const origin = Array.isArray(rawOrigin) ? rawOrigin[0] || "" : rawOrigin || "";
 
   if (!allowed.length || allowed.includes(origin)) {
     res.set("Access-Control-Allow-Origin", origin || "*");

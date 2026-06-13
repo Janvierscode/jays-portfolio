@@ -115,26 +115,30 @@ export default function HeroScene() {
   const [dpr, setDpr] = useState(1.5);
 
   return (
-    <Canvas
-      dpr={dpr}
-      camera={{ position: [0, 0.2, 5.5], fov: 45 }}
-      gl={{
-        antialias: true,
-        powerPreference: "high-performance",
-        alpha: true
-      }}
-    >
-      <PerformanceMonitor
-        onDecline={() => setDpr(1)}
-        onIncline={() => setDpr(1.75)}
-      />
-      <ambientLight intensity={0.4} />
-      <pointLight position={[4, 4, 5]} intensity={4.2} color="#22d3ee" />
-      <pointLight position={[-4, -2, 3]} intensity={2.6} color="#f59e0b" />
-      <spotLight position={[0, 4, 4]} angle={0.35} penumbra={0.8} intensity={2.4} />
-      <HologramCore />
-      <FloatingPanels />
-      <Stars radius={70} depth={40} count={900} factor={2.3} fade speed={0.35} />
-    </Canvas>
+    <div className="absolute inset-0 [&_canvas]:!h-full [&_canvas]:!w-full">
+      <Canvas
+        className="h-full w-full"
+        style={{ height: "100%", width: "100%" }}
+        dpr={dpr}
+        camera={{ position: [0, 0.2, 5.5], fov: 45 }}
+        gl={{
+          antialias: true,
+          powerPreference: "high-performance",
+          alpha: true
+        }}
+      >
+        <PerformanceMonitor
+          onDecline={() => setDpr(1)}
+          onIncline={() => setDpr(1.75)}
+        />
+        <ambientLight intensity={0.4} />
+        <pointLight position={[4, 4, 5]} intensity={4.2} color="#22d3ee" />
+        <pointLight position={[-4, -2, 3]} intensity={2.6} color="#f59e0b" />
+        <spotLight position={[0, 4, 4]} angle={0.35} penumbra={0.8} intensity={2.4} />
+        <HologramCore />
+        <FloatingPanels />
+        <Stars radius={70} depth={40} count={900} factor={2.3} fade speed={0.35} />
+      </Canvas>
+    </div>
   );
 }

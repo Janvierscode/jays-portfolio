@@ -50,7 +50,7 @@ export function HeroSection({ data }: { data: PortfolioData }) {
       <div className="absolute inset-0 bg-[linear-gradient(to_bottom,transparent,hsl(var(--background))_92%)]" />
       <div className="absolute inset-x-0 top-12 h-72 bg-[linear-gradient(100deg,transparent,hsl(var(--primary)/0.12),hsl(var(--accent)/0.08),transparent)] blur-2xl" />
 
-      <div className="section-shell relative z-10 grid min-h-[calc(100vh-4rem)] items-center gap-10 py-12 lg:grid-cols-[1.02fr_0.98fr]">
+      <div className="section-shell relative z-10 grid min-h-[calc(100vh-4rem)] items-center gap-10 pb-44 pt-10 sm:py-12 lg:grid-cols-[1.02fr_0.98fr]">
         <div className="pt-10">
           <Badge>
             <Sparkles className="mr-1 size-3" />
